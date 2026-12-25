@@ -1129,7 +1129,7 @@ async function runOne(file, card, force) {
   panes[1].parentElement.classList.toggle('dim', !blob);
 
   card.querySelector('.fmeta').title =
-    `match ${info.score} · residual ${info.residual} · logo ${info.size}px · alpha ${info.k} · ${info.path === 'shape' ? 'shape fitted' : 'profile ' + info.path}`;
+    `match ${info.score} · residual ${info.residual} · logo ${info.size}px · alpha ${info.k} · ${info.path === 'shape' ? 'shape fitted' : 'stored profile'}`;
 
   const actions = card.querySelector('.card-actions');
   actions.innerHTML = '';
