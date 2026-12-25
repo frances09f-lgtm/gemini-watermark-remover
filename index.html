@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gemini Watermark Remover — free, in your browser</title>
 <meta name="description" content="Remove the visible Gemini sparkle watermark from images. Runs entirely in your browser, full resolution, no upload, no signup, no limits.">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2c1.4 6.6 5.4 10.6 12 12-6.6 1.4-10.6 5.4-12 12-1.4-6.6-5.4-10.6-12-12 6.6-1.4 10.6-5.4 12-12z' fill='%232f6df6'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -24,7 +24,7 @@
 <main class="wrap">
   <section class="hero">
     <h1>Remove the Gemini sparkle</h1>
-    <p class="sub">Drop your Gemini images. The watermark is reversed with maths, not AI painting over it, so the pixels underneath come back exactly. Everything happens on your device.</p>
+    <p class="sub">Drop your Gemini images. The watermark is reversed with maths, not AI painting over it, so the pixels underneath come back. Everything happens on your device.</p>
     <ul class="chips">
       <li>Full original resolution</li>
       <li>No upload</li>
@@ -60,7 +60,7 @@
     <p class="formula">watermarked = α · logo + (1 − α) · original</p>
     <p>Because α is known and the logo is white, the original can be solved for directly:</p>
     <p class="formula">original = (watermarked − α · logo) / (1 − α)</p>
-    <p>The tool finds the sparkle by matching the shape of that map against the bottom right corner of the image, checks how strong the blend is, and only then undoes it. If it cannot find a watermark it says so and leaves your file alone.</p>
+    <p>The tool looks for the sparkle in the bottom right corner at any logo size from 20 to 120 pixels and any margin from the edge out to 15% of the shorter side, checks how strong the blend is, and only then undoes it. If the stored profiles do not fit the picture, it measures the four-point star in the image itself and solves the blend from that. If neither fits, it says so and leaves your file alone.</p>
     <p class="note">It removes the visible sparkle only. Invisible marks such as SynthID and C2PA metadata are not touched.</p>
   </section>
 </main>
@@ -70,6 +70,6 @@
 </footer>
 
 <div id="lightbox" class="lightbox"><img alt="preview"></div>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
