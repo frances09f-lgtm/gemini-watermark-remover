@@ -1,0 +1,49 @@
+Gemini Watermark Remover
+========================
+
+This project is MIT licensed. It reuses the reverse alpha blending method and
+calibrated watermark mask captures from the projects below, all MIT licensed.
+
+1. AllenK (Kwyshell) - GeminiWatermarkTool
+   https://github.com/allenk/GeminiWatermarkTool
+   Copyright (c) 2024 AllenK (Kwyshell)
+   MIT License.
+   Used for: the reverse alpha blending method, the 96x96 and 48x48 alpha
+   captures and the 36x36 current profile capture (all embedded in app.js as
+   base64 PNG), and the detection approach (high-pass
+   NCC plus confidence gating).
+
+2. Jad - gemini-watermark-remover
+   https://github.com/journey-ad/gemini-watermark-remover
+   Copyright (c) 2025 Jad
+   Copyright (c) 2024 AllenK (Kwyshell)
+   MIT License.
+   Used for: the newer 96x96 alpha profile capture (embedded in app.js) and the
+   Gemini output size/geometry notes.
+
+3. ishara-madu - gemini-watermark-remover
+   https://github.com/ishara-madu/gemini-watermark-remover
+   MIT License.
+   Used for: documentation of the browser-side reverse unblending formula.
+
+The MIT license text below applies to all three projects and to this one.
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
