@@ -461,7 +461,8 @@ function handleFiles(files) {
   const list = Array.from(files).filter((f) =>
     f.type.startsWith('image/') || /\.(png|jpe?g|webp|avif|gif|bmp)$/i.test(f.name));
   if (!list.length) return;
-  $('#empty').hidden = true;
+  const empty = $('#empty');
+  if (empty) empty.hidden = true;
   const grid = $('#results');
   for (const file of list) {
     const card = cardFor(file);
